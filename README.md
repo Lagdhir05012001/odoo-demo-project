@@ -1,2 +1,2 @@
 # odoo-demo-project
-This is demo repo.
+This is demo repo for odoo project.
